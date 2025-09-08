@@ -16,7 +16,7 @@ aws events \
 	--region us-east-1 \
 	put-rule --name rule-user_registered \
 	         --event-bus-name codely.domain_events \
-	         --event-pattern '{"detail-type": ["user.registered"]}'
+	         --event-pattern '{\"detail-type\": [\"user.registered\"]}'
 
 aws events put-targets --endpoint-url http://localhost:4566 \
     --region us-east-1 \
